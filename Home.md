@@ -38,6 +38,7 @@ public String[] multiApplication(String expresion)
 este método debe retornar un arreglo de String que corresponde a todas las aplicaciones posibles de la regla ("this") sobre el string "expresion". Este método DEBE usar los métodos hasAntecedent, applicationPoints y application.
 
 ***
+### Tareas pendientes clase Gramma:
 
 * método de derivationTest clase Gramma
 public String[] derivationTest(int limite, int maxLargo)
