@@ -15,7 +15,7 @@ La primera versión corresponde a un ejercicio en clases donde han aportado:
 ***
 
 ### Tareas pendientes clase RULE:
-
+***
 * método applicationsPoints clase Rule (Refactorizada de Regla)
 public int[] applicationPoints (String expresion);
 
@@ -39,7 +39,7 @@ este método debe retornar un arreglo de String que corresponde a todas las apli
 
 ***
 ### Tareas pendientes clase Gramma:
-
+***
 * método de derivationTest clase Gramma
 public String[] derivationTest(int limite, int maxLargo)
 
